@@ -68,10 +68,10 @@ Public pull requests in other people’s repositories. Merged cards show contrib
 #### Upcoming · open pull requests
 
 <p align="left">
-  <a href="https://github.com/gosom/google-maps-scraper/pull/365"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: gosom/google-maps-scraper #365 — Pin a compatible Redoc bundle for the API documentation" /></a>
-  <a href="https://github.com/haskell/cabal/pull/12663"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: haskell/cabal #12663 — Name local no-index repositories in index-state warnings" /></a>
-  <a href="https://github.com/XiaoYouChR/Ghost-Downloader-3/pull/1180"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: XiaoYouChR/Ghost-Downloader-3 #1180 — fix: release the sleep inhibitor after cancelling the last download" /></a>
-  <a href="https://github.com/jekyll/jekyll/pull/10059"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: jekyll/jekyll #10059 — docs: explain differences in highlighted code markup" /></a>
+  <a href="https://github.com/XiaoYouChR/Ghost-Downloader-3/pull/1180"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: XiaoYouChR/Ghost-Downloader-3 #1180 — fix: release the sleep inhibitor after cancelling the last download" /></a>
+  <a href="https://github.com/wallabag/wallabag/pull/9263"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: wallabag/wallabag #9263 — Use protected POST forms for browser logout" /></a>
+  <a href="https://github.com/gosom/google-maps-scraper/pull/365"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: gosom/google-maps-scraper #365 — Pin a compatible Redoc bundle for the API documentation" /></a>
+  <a href="https://github.com/haskell/cabal/pull/12663"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: haskell/cabal #12663 — Name local no-index repositories in index-state warnings" /></a>
 </p>
 
 [Explore all my public contributions](https://github.com/pulls?q=is%3Apr%20is%3Apublic%20author%3AGolden007-prog%20-user%3AGolden007-prog) · Cards refresh automatically every 6 hours.
