@@ -54,24 +54,24 @@ A selection of my independent projects, capstone work and team hackathon builds.
 
 Public pull requests in other people’s repositories. Merged cards show contributions merged by someone other than me; open cards show upcoming work awaiting a decision.
 
-<img src="./assets/contributions/overview.svg" width="100%" alt="201 merged contributions, 78 open pull requests, across 245 external projects" />
+<img src="./assets/contributions/overview.svg" width="100%" alt="207 merged contributions, 113 open pull requests, across 285 external projects" />
 
 #### Merged contributions
 
 <p align="left">
-  <a href="https://github.com/haskell/cabal/pull/12663"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: haskell/cabal #12663 — Name local no-index repositories in index-state warnings" /></a>
-  <a href="https://github.com/vim-airline/vim-airline/pull/2772"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: vim-airline/vim-airline #2772 — Preserve tab numbers in truncated panel labels" /></a>
-  <a href="https://github.com/solidjs/solid/pull/5188"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: solidjs/solid #5188 — fix(web): retain server nodes during deferred hydration" /></a>
-  <a href="https://github.com/backnotprop/plannotator/pull/4088"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: backnotprop/plannotator #4088 — Fix GitLab Inbox diff when raw_diffs is unavailable" /></a>
+  <a href="https://github.com/HKUDS/DeepTutor/pull/3134"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: HKUDS/DeepTutor #3134 — fix(research): preserve disabled reasoning during structured retries" /></a>
+  <a href="https://github.com/touying-typ/touying/pull/466"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: touying-typ/touying #466 — docs: clarify animate placement priority" /></a>
+  <a href="https://github.com/thedotmack/claude-mem/pull/6632"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: thedotmack/claude-mem #6632 — fix(auto-update): show recovery when the supervisor never starts" /></a>
+  <a href="https://github.com/Mesh-LLM/mesh-llm/pull/3245"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: Mesh-LLM/mesh-llm #3245 — docs: correct plugin install and delete guidance" /></a>
 </p>
 
 #### Upcoming · open pull requests
 
 <p align="left">
-  <a href="https://github.com/XiaoYouChR/Ghost-Downloader-3/pull/1180"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: XiaoYouChR/Ghost-Downloader-3 #1180 — fix: release the sleep inhibitor after cancelling the last download" /></a>
-  <a href="https://github.com/wallabag/wallabag/pull/9263"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: wallabag/wallabag #9263 — Use protected POST forms for browser logout" /></a>
-  <a href="https://github.com/gosom/google-maps-scraper/pull/365"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: gosom/google-maps-scraper #365 — Pin a compatible Redoc bundle for the API documentation" /></a>
-  <a href="https://github.com/jekyll/jekyll/pull/10059"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: jekyll/jekyll #10059 — docs: explain differences in highlighted code markup" /></a>
+  <a href="https://github.com/codecrafters-io/build-your-own-x/pull/2129"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: codecrafters-io/build-your-own-x #2129 — Add game engine tutorials to the Game section" /></a>
+  <a href="https://github.com/SWE-agent/mini-swe-agent/pull/1072"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: SWE-agent/mini-swe-agent #1072 — fix(models): enforce global call limits before model queries" /></a>
+  <a href="https://github.com/kristijanhusak/vim-dadbod-ui/pull/360"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: kristijanhusak/vim-dadbod-ui #360 — Add mappings for jq query buffers" /></a>
+  <a href="https://github.com/vimeo/psalm/pull/15495"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: vimeo/psalm #15495 — fix(types): account for overflow in negated float checks" /></a>
 </p>
 
 [Explore all my public contributions](https://github.com/pulls?q=is%3Apr%20is%3Apublic%20author%3AGolden007-prog%20-user%3AGolden007-prog) · Cards refresh automatically every 6 hours.
