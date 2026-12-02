@@ -54,24 +54,24 @@ A selection of my independent projects, capstone work and team hackathon builds.
 
 Public pull requests in other people’s repositories. Merged cards show contributions merged by someone other than me; open cards show upcoming work awaiting a decision.
 
-<img src="./assets/contributions/overview.svg" width="100%" alt="207 merged contributions, 113 open pull requests, across 285 external projects" />
+<img src="./assets/contributions/overview.svg" width="100%" alt="217 merged contributions, 108 open pull requests, across 290 external projects" />
 
 #### Merged contributions
 
 <p align="left">
-  <a href="https://github.com/HKUDS/DeepTutor/pull/3134"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: HKUDS/DeepTutor #3134 — fix(research): preserve disabled reasoning during structured retries" /></a>
-  <a href="https://github.com/touying-typ/touying/pull/466"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: touying-typ/touying #466 — docs: clarify animate placement priority" /></a>
-  <a href="https://github.com/thedotmack/claude-mem/pull/6632"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: thedotmack/claude-mem #6632 — fix(auto-update): show recovery when the supervisor never starts" /></a>
-  <a href="https://github.com/Mesh-LLM/mesh-llm/pull/3245"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: Mesh-LLM/mesh-llm #3245 — docs: correct plugin install and delete guidance" /></a>
+  <a href="https://github.com/vimeo/psalm/pull/15495"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: vimeo/psalm #15495 — fix(types): account for overflow in negated float checks" /></a>
+  <a href="https://github.com/thedotmack/claude-mem/pull/6641"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: thedotmack/claude-mem #6641 — Log the detached updater hop before it spawns the supervisor" /></a>
+  <a href="https://github.com/github-linguist/linguist/pull/8370"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: github-linguist/linguist #8370 — Add f90 as an alias for Fortran Free Form" /></a>
+  <a href="https://github.com/KnifeLemon/Filee/pull/1933"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: KnifeLemon/Filee #1933 — docs: explain video to GIF preset settings" /></a>
 </p>
 
 #### Upcoming · open pull requests
 
 <p align="left">
-  <a href="https://github.com/codecrafters-io/build-your-own-x/pull/2129"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: codecrafters-io/build-your-own-x #2129 — Add game engine tutorials to the Game section" /></a>
-  <a href="https://github.com/SWE-agent/mini-swe-agent/pull/1072"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: SWE-agent/mini-swe-agent #1072 — fix(models): enforce global call limits before model queries" /></a>
-  <a href="https://github.com/kristijanhusak/vim-dadbod-ui/pull/360"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: kristijanhusak/vim-dadbod-ui #360 — Add mappings for jq query buffers" /></a>
-  <a href="https://github.com/vimeo/psalm/pull/15495"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: vimeo/psalm #15495 — fix(types): account for overflow in negated float checks" /></a>
+  <a href="https://github.com/wallabag/wallabag/pull/9263"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: wallabag/wallabag #9263 — Use protected POST forms for browser logout" /></a>
+  <a href="https://github.com/github/spec-kit/pull/5652"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: github/spec-kit #5652 — test: match the broken workflow package namespace" /></a>
+  <a href="https://github.com/kepano/obsidian-minimal/pull/932"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: kepano/obsidian-minimal #932 — Align heading defaults in Style Settings" /></a>
+  <a href="https://github.com/aureuserp/aureuserp/pull/1746"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: aureuserp/aureuserp #1746 — fix: restore default inventory routes with their features" /></a>
 </p>
 
 [Explore all my public contributions](https://github.com/pulls?q=is%3Apr%20is%3Apublic%20author%3AGolden007-prog%20-user%3AGolden007-prog) · Cards refresh automatically every 6 hours.
