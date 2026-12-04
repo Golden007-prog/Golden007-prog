@@ -54,24 +54,24 @@ A selection of my independent projects, capstone work and team hackathon builds.
 
 Public pull requests in other people’s repositories. Merged cards show contributions merged by someone other than me; open cards show upcoming work awaiting a decision.
 
-<img src="./assets/contributions/overview.svg" width="100%" alt="229 merged contributions, 143 open pull requests, across 333 external projects" />
+<img src="./assets/contributions/overview.svg" width="100%" alt="233 merged contributions, 137 open pull requests, across 331 external projects" />
 
 #### Merged contributions
 
 <p align="left">
-  <a href="https://github.com/esmuellert/codediff.nvim/pull/596"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: esmuellert/codediff.nvim #596 — fix(explorer): keep both entries when a directory becomes a file" /></a>
-  <a href="https://github.com/addyosmani/agent-skills/pull/825"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: addyosmani/agent-skills #825 — docs: remove stale contributor script count" /></a>
-  <a href="https://github.com/msitarzewski/agency-agents/pull/1340"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: msitarzewski/agency-agents #1340 — docs: clarify the product discovery example roster" /></a>
-  <a href="https://github.com/Anil-matcha/Open-Generative-AI/pull/425"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: Anil-matcha/Open-Generative-AI #425 — Show repair for a Windows local engine that cannot start" /></a>
+  <a href="https://github.com/danbooru/danbooru/pull/7023"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: danbooru/danbooru #7023 — Fix #7018: Show reordered other names in artist versions" /></a>
+  <a href="https://github.com/hieunc229/mailflare/pull/563"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: hieunc229/mailflare #563 — fix(jmap): preserve structured draft bodies" /></a>
+  <a href="https://github.com/noctalia-dev/community-templates/pull/231"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: noctalia-dev/community-templates #231 — Support Flatpak installs in the Karere template" /></a>
+  <a href="https://github.com/shinchiro/mpv-winbuild-cmake/pull/870"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: shinchiro/mpv-winbuild-cmake #870 — Fix SVT-AV1 linking on i686" /></a>
 </p>
 
 #### Upcoming · open pull requests
 
 <p align="left">
-  <a href="https://github.com/rails/rails/pull/60101"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: rails/rails #60101 — Preserve lazy parameter parser coverage with eager loading" /></a>
-  <a href="https://github.com/pyenv/pyenv/pull/3671"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: pyenv/pyenv #3671 — python-build: reuse the PyPy binary unavailable diagnostic" /></a>
-  <a href="https://github.com/QwenLM/qwen-code/pull/19008"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: QwenLM/qwen-code #19008 — Fix Windows deferred updater process waits" /></a>
-  <a href="https://github.com/cp-algorithms/cp-algorithms/pull/1781"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: cp-algorithms/cp-algorithms #1781 — Explain the exactly-r inclusion-exclusion sums" /></a>
+  <a href="https://github.com/oxsecurity/megalinter/pull/9674"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: oxsecurity/megalinter #9674 — Recognize all standard Markdownlint config filenames" /></a>
+  <a href="https://github.com/roundcube/roundcubemail/pull/10467"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: roundcube/roundcubemail #10467 — Keep the Elastic recipient dialog visible at fractional zoom" /></a>
+  <a href="https://github.com/wallabag/wallabag/pull/9263"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: wallabag/wallabag #9263 — Use protected POST forms for browser logout" /></a>
+  <a href="https://github.com/vim-test/vim-test/pull/954"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: vim-test/vim-test #954 — Support named Testify subtests in Delve TestNearest" /></a>
 </p>
 
 [Explore all my public contributions](https://github.com/pulls?q=is%3Apr%20is%3Apublic%20author%3AGolden007-prog%20-user%3AGolden007-prog) · Cards refresh automatically every 6 hours.
