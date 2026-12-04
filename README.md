@@ -54,21 +54,21 @@ A selection of my independent projects, capstone work and team hackathon builds.
 
 Public pull requests in other people’s repositories. Merged cards show contributions merged by someone other than me; open cards show upcoming work awaiting a decision.
 
-<img src="./assets/contributions/overview.svg" width="100%" alt="233 merged contributions, 137 open pull requests, across 331 external projects" />
+<img src="./assets/contributions/overview.svg" width="100%" alt="234 merged contributions, 135 open pull requests, across 330 external projects" />
 
 #### Merged contributions
 
 <p align="left">
-  <a href="https://github.com/danbooru/danbooru/pull/7023"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: danbooru/danbooru #7023 — Fix #7018: Show reordered other names in artist versions" /></a>
-  <a href="https://github.com/hieunc229/mailflare/pull/563"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: hieunc229/mailflare #563 — fix(jmap): preserve structured draft bodies" /></a>
-  <a href="https://github.com/noctalia-dev/community-templates/pull/231"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: noctalia-dev/community-templates #231 — Support Flatpak installs in the Karere template" /></a>
-  <a href="https://github.com/shinchiro/mpv-winbuild-cmake/pull/870"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: shinchiro/mpv-winbuild-cmake #870 — Fix SVT-AV1 linking on i686" /></a>
+  <a href="https://github.com/oxsecurity/megalinter/pull/9674"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: oxsecurity/megalinter #9674 — Recognize all standard Markdownlint config filenames" /></a>
+  <a href="https://github.com/danbooru/danbooru/pull/7023"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: danbooru/danbooru #7023 — Fix #7018: Show reordered other names in artist versions" /></a>
+  <a href="https://github.com/hieunc229/mailflare/pull/563"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: hieunc229/mailflare #563 — fix(jmap): preserve structured draft bodies" /></a>
+  <a href="https://github.com/noctalia-dev/community-templates/pull/231"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: noctalia-dev/community-templates #231 — Support Flatpak installs in the Karere template" /></a>
 </p>
 
 #### Upcoming · open pull requests
 
 <p align="left">
-  <a href="https://github.com/oxsecurity/megalinter/pull/9674"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: oxsecurity/megalinter #9674 — Recognize all standard Markdownlint config filenames" /></a>
+  <a href="https://github.com/aureuserp/aureuserp/pull/1746"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: aureuserp/aureuserp #1746 — fix: restore default inventory routes with their features" /></a>
   <a href="https://github.com/roundcube/roundcubemail/pull/10467"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: roundcube/roundcubemail #10467 — Keep the Elastic recipient dialog visible at fractional zoom" /></a>
   <a href="https://github.com/wallabag/wallabag/pull/9263"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: wallabag/wallabag #9263 — Use protected POST forms for browser logout" /></a>
   <a href="https://github.com/vim-test/vim-test/pull/954"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: vim-test/vim-test #954 — Support named Testify subtests in Delve TestNearest" /></a>
