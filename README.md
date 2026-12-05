@@ -54,15 +54,15 @@ A selection of my independent projects, capstone work and team hackathon builds.
 
 Public pull requests in other people’s repositories. Merged cards show contributions merged by someone other than me; open cards show upcoming work awaiting a decision.
 
-<img src="./assets/contributions/overview.svg" width="100%" alt="234 merged contributions, 135 open pull requests, across 330 external projects" />
+<img src="./assets/contributions/overview.svg" width="100%" alt="235 merged contributions, 134 open pull requests, across 330 external projects" />
 
 #### Merged contributions
 
 <p align="left">
-  <a href="https://github.com/oxsecurity/megalinter/pull/9674"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: oxsecurity/megalinter #9674 — Recognize all standard Markdownlint config filenames" /></a>
-  <a href="https://github.com/danbooru/danbooru/pull/7023"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: danbooru/danbooru #7023 — Fix #7018: Show reordered other names in artist versions" /></a>
-  <a href="https://github.com/hieunc229/mailflare/pull/563"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: hieunc229/mailflare #563 — fix(jmap): preserve structured draft bodies" /></a>
-  <a href="https://github.com/noctalia-dev/community-templates/pull/231"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: noctalia-dev/community-templates #231 — Support Flatpak installs in the Karere template" /></a>
+  <a href="https://github.com/Ebony-Vinyl/dsh-our-free-model/pull/1086"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: Ebony-Vinyl/dsh-our-free-model #1086 — fix: honor the self-managed update check interval" /></a>
+  <a href="https://github.com/oxsecurity/megalinter/pull/9674"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: oxsecurity/megalinter #9674 — Recognize all standard Markdownlint config filenames" /></a>
+  <a href="https://github.com/danbooru/danbooru/pull/7023"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: danbooru/danbooru #7023 — Fix #7018: Show reordered other names in artist versions" /></a>
+  <a href="https://github.com/hieunc229/mailflare/pull/563"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: hieunc229/mailflare #563 — fix(jmap): preserve structured draft bodies" /></a>
 </p>
 
 #### Upcoming · open pull requests
