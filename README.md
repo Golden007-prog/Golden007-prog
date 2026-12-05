@@ -68,10 +68,10 @@ Public pull requests in other people’s repositories. Merged cards show contrib
 #### Upcoming · open pull requests
 
 <p align="left">
-  <a href="https://github.com/aureuserp/aureuserp/pull/1746"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: aureuserp/aureuserp #1746 — fix: restore default inventory routes with their features" /></a>
-  <a href="https://github.com/roundcube/roundcubemail/pull/10467"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: roundcube/roundcubemail #10467 — Keep the Elastic recipient dialog visible at fractional zoom" /></a>
-  <a href="https://github.com/wallabag/wallabag/pull/9263"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: wallabag/wallabag #9263 — Use protected POST forms for browser logout" /></a>
-  <a href="https://github.com/vim-test/vim-test/pull/954"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: vim-test/vim-test #954 — Support named Testify subtests in Delve TestNearest" /></a>
+  <a href="https://github.com/AlDanial/cloc/pull/1006"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: AlDanial/cloc #1006 — Fix Git diffs with BSD tar when files span archive batches" /></a>
+  <a href="https://github.com/HeshamFS/materials-simulation-skills/pull/15"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: HeshamFS/materials-simulation-skills #15 — Add deterministic PBS job headers" /></a>
+  <a href="https://github.com/aureuserp/aureuserp/pull/1746"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: aureuserp/aureuserp #1746 — fix: restore default inventory routes with their features" /></a>
+  <a href="https://github.com/roundcube/roundcubemail/pull/10467"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: roundcube/roundcubemail #10467 — Keep the Elastic recipient dialog visible at fractional zoom" /></a>
 </p>
 
 [Explore all my public contributions](https://github.com/pulls?q=is%3Apr%20is%3Apublic%20author%3AGolden007-prog%20-user%3AGolden007-prog) · Cards refresh automatically every 6 hours.
