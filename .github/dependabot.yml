@@ -1,0 +1,14 @@
+# Keeps the SHA-pinned actions in .github/workflows up to date.
+# Updates are grouped into a single monthly pull request to keep noise low.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      github-actions:
+        patterns:
+          - "*"
+    commit-message:
+      prefix: "ci"
