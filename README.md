@@ -54,24 +54,24 @@ A selection of my independent projects, capstone work and team hackathon builds.
 
 Public pull requests in other people’s repositories. Merged cards show contributions merged by someone other than me; open cards show upcoming work awaiting a decision.
 
-<img src="./assets/contributions/overview.svg" width="100%" alt="237 merged contributions, 132 open pull requests, across 330 external projects" />
+<img src="./assets/contributions/overview.svg" width="100%" alt="238 merged contributions, 131 open pull requests, across 330 external projects" />
 
 #### Merged contributions
 
 <p align="left">
-  <a href="https://github.com/GopeedLab/gopeed/pull/1690"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: GopeedLab/gopeed #1690 — Keep the file extension when renaming a single download" /></a>
-  <a href="https://github.com/aardappel/goose/pull/462"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: aardappel/goose #462 — Suppress redundant reference warnings in generic calls" /></a>
-  <a href="https://github.com/Ebony-Vinyl/dsh-our-free-model/pull/1086"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: Ebony-Vinyl/dsh-our-free-model #1086 — fix: honor the self-managed update check interval" /></a>
-  <a href="https://github.com/oxsecurity/megalinter/pull/9674"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: oxsecurity/megalinter #9674 — Recognize all standard Markdownlint config filenames" /></a>
+  <a href="https://github.com/rusty-key/spoken-wow/pull/1516"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: rusty-key/spoken-wow #1516 — Keep an ellipsis inside its subtitle sentence" /></a>
+  <a href="https://github.com/GopeedLab/gopeed/pull/1690"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: GopeedLab/gopeed #1690 — Keep the file extension when renaming a single download" /></a>
+  <a href="https://github.com/aardappel/goose/pull/462"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: aardappel/goose #462 — Suppress redundant reference warnings in generic calls" /></a>
+  <a href="https://github.com/Ebony-Vinyl/dsh-our-free-model/pull/1086"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: Ebony-Vinyl/dsh-our-free-model #1086 — fix: honor the self-managed update check interval" /></a>
 </p>
 
 #### Upcoming · open pull requests
 
 <p align="left">
-  <a href="https://github.com/neondatabase/website/pull/7218"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: neondatabase/website #7218 — Link Claimable Neon from the serverless driver guide" /></a>
-  <a href="https://github.com/Manavarya09/design-extract/pull/224"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: Manavarya09/design-extract #224 — docs: clarify design token export compatibility" /></a>
-  <a href="https://github.com/AlDanial/cloc/pull/1006"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: AlDanial/cloc #1006 — Fix Git diffs with BSD tar when files span archive batches" /></a>
-  <a href="https://github.com/HeshamFS/materials-simulation-skills/pull/15"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: HeshamFS/materials-simulation-skills #15 — Add deterministic PBS job headers" /></a>
+  <a href="https://github.com/visgl/deck.gl/pull/11322"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: visgl/deck.gl #11322 — Wait for TileLayer sublayers before reporting readiness" /></a>
+  <a href="https://github.com/vim-test/vim-test/pull/954"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: vim-test/vim-test #954 — Support named Testify subtests in Delve TestNearest" /></a>
+  <a href="https://github.com/alibaba/MNN/pull/5262"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: alibaba/MNN #5262 — [Converter:Bugfix] Normalize leading ONNX LayerNormalization axis" /></a>
+  <a href="https://github.com/neondatabase/website/pull/7218"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: neondatabase/website #7218 — Link Claimable Neon from the serverless driver guide" /></a>
 </p>
 
 [Explore all my public contributions](https://github.com/pulls?q=is%3Apr%20is%3Apublic%20author%3AGolden007-prog%20-user%3AGolden007-prog) · Cards refresh automatically every 6 hours.
