@@ -68,10 +68,10 @@ Public pull requests in other people’s repositories. Merged cards show contrib
 #### Upcoming · open pull requests
 
 <p align="left">
-  <a href="https://github.com/visgl/deck.gl/pull/11322"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: visgl/deck.gl #11322 — Wait for TileLayer sublayers before reporting readiness" /></a>
-  <a href="https://github.com/vim-test/vim-test/pull/954"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: vim-test/vim-test #954 — Support named Testify subtests in Delve TestNearest" /></a>
-  <a href="https://github.com/alibaba/MNN/pull/5262"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: alibaba/MNN #5262 — [Converter:Bugfix] Normalize leading ONNX LayerNormalization axis" /></a>
-  <a href="https://github.com/neondatabase/website/pull/7218"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: neondatabase/website #7218 — Link Claimable Neon from the serverless driver guide" /></a>
+  <a href="https://github.com/MakieOrg/Makie.jl/pull/5935"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: MakieOrg/Makie.jl #5935 — Honor FastPixel marker shapes in GLMakie" /></a>
+  <a href="https://github.com/visgl/deck.gl/pull/11322"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: visgl/deck.gl #11322 — Wait for TileLayer sublayers before reporting readiness" /></a>
+  <a href="https://github.com/vim-test/vim-test/pull/954"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: vim-test/vim-test #954 — Support named Testify subtests in Delve TestNearest" /></a>
+  <a href="https://github.com/alibaba/MNN/pull/5262"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: alibaba/MNN #5262 — [Converter:Bugfix] Normalize leading ONNX LayerNormalization axis" /></a>
 </p>
 
 [Explore all my public contributions](https://github.com/pulls?q=is%3Apr%20is%3Apublic%20author%3AGolden007-prog%20-user%3AGolden007-prog) · Cards refresh automatically every 6 hours.
