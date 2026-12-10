@@ -54,24 +54,24 @@ A selection of my independent projects, capstone work and team hackathon builds.
 
 Public pull requests in other people’s repositories. Merged cards show contributions merged by someone other than me; open cards show upcoming work awaiting a decision.
 
-<img src="./assets/contributions/overview.svg" width="100%" alt="240 merged contributions, 129 open pull requests, across 330 external projects" />
+<img src="./assets/contributions/overview.svg" width="100%" alt="242 merged contributions, 127 open pull requests, across 330 external projects" />
 
 #### Merged contributions
 
 <p align="left">
-  <a href="https://github.com/Manavarya09/design-extract/pull/224"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: Manavarya09/design-extract #224 — docs: clarify design token export compatibility" /></a>
-  <a href="https://github.com/Freika/dawarich/pull/4094"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: Freika/dawarich #4094 — Fix the point count on completed FIT imports" /></a>
-  <a href="https://github.com/rusty-key/spoken-wow/pull/1516"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: rusty-key/spoken-wow #1516 — Keep an ellipsis inside its subtitle sentence" /></a>
-  <a href="https://github.com/GopeedLab/gopeed/pull/1690"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: GopeedLab/gopeed #1690 — Keep the file extension when renaming a single download" /></a>
+  <a href="https://github.com/bendlang/bend/pull/2371"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: bendlang/bend #2371 — docs: document the compiled Nat arithmetic limit" /></a>
+  <a href="https://github.com/alibaba/MNN/pull/5262"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: alibaba/MNN #5262 — [Converter:Bugfix] Normalize leading ONNX LayerNormalization axis" /></a>
+  <a href="https://github.com/Manavarya09/design-extract/pull/224"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: Manavarya09/design-extract #224 — docs: clarify design token export compatibility" /></a>
+  <a href="https://github.com/Freika/dawarich/pull/4094"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: Freika/dawarich #4094 — Fix the point count on completed FIT imports" /></a>
 </p>
 
 #### Upcoming · open pull requests
 
 <p align="left">
-  <a href="https://github.com/MakieOrg/Makie.jl/pull/5935"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: MakieOrg/Makie.jl #5935 — Honor FastPixel marker shapes in GLMakie" /></a>
-  <a href="https://github.com/visgl/deck.gl/pull/11322"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: visgl/deck.gl #11322 — Wait for TileLayer sublayers before reporting readiness" /></a>
-  <a href="https://github.com/vim-test/vim-test/pull/954"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: vim-test/vim-test #954 — Support named Testify subtests in Delve TestNearest" /></a>
-  <a href="https://github.com/alibaba/MNN/pull/5262"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: alibaba/MNN #5262 — [Converter:Bugfix] Normalize leading ONNX LayerNormalization axis" /></a>
+  <a href="https://github.com/Genymobile/scrcpy/pull/7196"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: Genymobile/scrcpy #7196 — Explain the server upload summary in the FAQ" /></a>
+  <a href="https://github.com/ChrisTitusTech/winutil/pull/5305"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: ChrisTitusTech/winutil #5305 — fix(install): update the BlurAutoClicker website link" /></a>
+  <a href="https://github.com/tobi/qmd/pull/1143"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: tobi/qmd #1143 — fix(mcp): reject unknown collection filters" /></a>
+  <a href="https://github.com/MakieOrg/Makie.jl/pull/5935"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: MakieOrg/Makie.jl #5935 — Honor FastPixel marker shapes in GLMakie" /></a>
 </p>
 
 [Explore all my public contributions](https://github.com/pulls?q=is%3Apr%20is%3Apublic%20author%3AGolden007-prog%20-user%3AGolden007-prog) · Cards refresh automatically every 6 hours.
