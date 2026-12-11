@@ -54,15 +54,15 @@ A selection of my independent projects, capstone work and team hackathon builds.
 
 Public pull requests in other people’s repositories. Merged cards show contributions merged by someone other than me; open cards show upcoming work awaiting a decision.
 
-<img src="./assets/contributions/overview.svg" width="100%" alt="242 merged contributions, 127 open pull requests, across 330 external projects" />
+<img src="./assets/contributions/overview.svg" width="100%" alt="244 merged contributions, 125 open pull requests, across 330 external projects" />
 
 #### Merged contributions
 
 <p align="left">
-  <a href="https://github.com/bendlang/bend/pull/2371"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: bendlang/bend #2371 — docs: document the compiled Nat arithmetic limit" /></a>
-  <a href="https://github.com/alibaba/MNN/pull/5262"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: alibaba/MNN #5262 — [Converter:Bugfix] Normalize leading ONNX LayerNormalization axis" /></a>
-  <a href="https://github.com/Manavarya09/design-extract/pull/224"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: Manavarya09/design-extract #224 — docs: clarify design token export compatibility" /></a>
-  <a href="https://github.com/Freika/dawarich/pull/4094"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: Freika/dawarich #4094 — Fix the point count on completed FIT imports" /></a>
+  <a href="https://github.com/Chain-Love/chain-love/pull/5430"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: Chain-Love/chain-love #5430 — data(algorand): list the Conduit LocalNet Importer" /></a>
+  <a href="https://github.com/coreyhaines31/marketingskills/pull/1101"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: coreyhaines31/marketingskills #1101 — fix(churn-prevention): ground customer drafts in billing policy" /></a>
+  <a href="https://github.com/bendlang/bend/pull/2371"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: bendlang/bend #2371 — docs: document the compiled Nat arithmetic limit" /></a>
+  <a href="https://github.com/alibaba/MNN/pull/5262"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: alibaba/MNN #5262 — [Converter:Bugfix] Normalize leading ONNX LayerNormalization axis" /></a>
 </p>
 
 #### Upcoming · open pull requests
