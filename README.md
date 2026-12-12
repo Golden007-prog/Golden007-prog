@@ -68,10 +68,10 @@ Public pull requests in other people’s repositories. Merged cards show contrib
 #### Upcoming · open pull requests
 
 <p align="left">
-  <a href="https://github.com/Genymobile/scrcpy/pull/7196"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: Genymobile/scrcpy #7196 — Explain the server upload summary in the FAQ" /></a>
-  <a href="https://github.com/ChrisTitusTech/winutil/pull/5305"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: ChrisTitusTech/winutil #5305 — fix(install): update the BlurAutoClicker website link" /></a>
-  <a href="https://github.com/tobi/qmd/pull/1143"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: tobi/qmd #1143 — fix(mcp): reject unknown collection filters" /></a>
-  <a href="https://github.com/MakieOrg/Makie.jl/pull/5935"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: MakieOrg/Makie.jl #5935 — Honor FastPixel marker shapes in GLMakie" /></a>
+  <a href="https://github.com/lay295/TwitchDownloader/pull/1686"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: lay295/TwitchDownloader #1686 — Preserve the configured font for supported usernames" /></a>
+  <a href="https://github.com/Genymobile/scrcpy/pull/7196"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: Genymobile/scrcpy #7196 — Explain the server upload summary in the FAQ" /></a>
+  <a href="https://github.com/ChrisTitusTech/winutil/pull/5305"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: ChrisTitusTech/winutil #5305 — fix(install): update the BlurAutoClicker website link" /></a>
+  <a href="https://github.com/tobi/qmd/pull/1143"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: tobi/qmd #1143 — fix(mcp): reject unknown collection filters" /></a>
 </p>
 
 [Explore all my public contributions](https://github.com/pulls?q=is%3Apr%20is%3Apublic%20author%3AGolden007-prog%20-user%3AGolden007-prog) · Cards refresh automatically every 6 hours.
