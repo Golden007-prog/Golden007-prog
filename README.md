@@ -54,15 +54,15 @@ A selection of my independent projects, capstone work and team hackathon builds.
 
 Public pull requests in other people’s repositories. Merged cards show contributions merged by someone other than me; open cards show upcoming work awaiting a decision.
 
-<img src="./assets/contributions/overview.svg" width="100%" alt="244 merged contributions, 125 open pull requests, across 330 external projects" />
+<img src="./assets/contributions/overview.svg" width="100%" alt="245 merged contributions, 122 open pull requests, across 329 external projects" />
 
 #### Merged contributions
 
 <p align="left">
-  <a href="https://github.com/Chain-Love/chain-love/pull/5430"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: Chain-Love/chain-love #5430 — data(algorand): list the Conduit LocalNet Importer" /></a>
-  <a href="https://github.com/coreyhaines31/marketingskills/pull/1101"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: coreyhaines31/marketingskills #1101 — fix(churn-prevention): ground customer drafts in billing policy" /></a>
-  <a href="https://github.com/bendlang/bend/pull/2371"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: bendlang/bend #2371 — docs: document the compiled Nat arithmetic limit" /></a>
-  <a href="https://github.com/alibaba/MNN/pull/5262"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: alibaba/MNN #5262 — [Converter:Bugfix] Normalize leading ONNX LayerNormalization axis" /></a>
+  <a href="https://github.com/freeCodeCamp/devdocs/pull/2805"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: freeCodeCamp/devdocs #2805 — Update Minitest documentation to 6.1.0" /></a>
+  <a href="https://github.com/Chain-Love/chain-love/pull/5430"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: Chain-Love/chain-love #5430 — data(algorand): list the Conduit LocalNet Importer" /></a>
+  <a href="https://github.com/coreyhaines31/marketingskills/pull/1101"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: coreyhaines31/marketingskills #1101 — fix(churn-prevention): ground customer drafts in billing policy" /></a>
+  <a href="https://github.com/bendlang/bend/pull/2371"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: bendlang/bend #2371 — docs: document the compiled Nat arithmetic limit" /></a>
 </p>
 
 #### Upcoming · open pull requests
