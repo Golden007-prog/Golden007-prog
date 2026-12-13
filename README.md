@@ -54,23 +54,23 @@ A selection of my independent projects, capstone work and team hackathon builds.
 
 Public pull requests in other people’s repositories. Merged cards show contributions merged by someone other than me; open cards show upcoming work awaiting a decision.
 
-<img src="./assets/contributions/overview.svg" width="100%" alt="245 merged contributions, 122 open pull requests, across 329 external projects" />
+<img src="./assets/contributions/overview.svg" width="100%" alt="245 merged contributions, 121 open pull requests, across 328 external projects" />
 
 #### Merged contributions
 
 <p align="left">
-  <a href="https://github.com/freeCodeCamp/devdocs/pull/2805"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: freeCodeCamp/devdocs #2805 — Update Minitest documentation to 6.1.0" /></a>
-  <a href="https://github.com/Chain-Love/chain-love/pull/5430"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: Chain-Love/chain-love #5430 — data(algorand): list the Conduit LocalNet Importer" /></a>
-  <a href="https://github.com/coreyhaines31/marketingskills/pull/1101"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: coreyhaines31/marketingskills #1101 — fix(churn-prevention): ground customer drafts in billing policy" /></a>
-  <a href="https://github.com/bendlang/bend/pull/2371"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: bendlang/bend #2371 — docs: document the compiled Nat arithmetic limit" /></a>
+  <a href="https://github.com/ChrisTitusTech/winutil/pull/5305"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: ChrisTitusTech/winutil #5305 — fix(install): update the BlurAutoClicker website link" /></a>
+  <a href="https://github.com/freeCodeCamp/devdocs/pull/2805"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: freeCodeCamp/devdocs #2805 — Update Minitest documentation to 6.1.0" /></a>
+  <a href="https://github.com/Chain-Love/chain-love/pull/5430"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: Chain-Love/chain-love #5430 — data(algorand): list the Conduit LocalNet Importer" /></a>
+  <a href="https://github.com/coreyhaines31/marketingskills/pull/1101"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: coreyhaines31/marketingskills #1101 — fix(churn-prevention): ground customer drafts in billing policy" /></a>
 </p>
 
 #### Upcoming · open pull requests
 
 <p align="left">
-  <a href="https://github.com/lay295/TwitchDownloader/pull/1686"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: lay295/TwitchDownloader #1686 — Preserve the configured font for supported usernames" /></a>
-  <a href="https://github.com/Genymobile/scrcpy/pull/7196"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: Genymobile/scrcpy #7196 — Explain the server upload summary in the FAQ" /></a>
-  <a href="https://github.com/ChrisTitusTech/winutil/pull/5305"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: ChrisTitusTech/winutil #5305 — fix(install): update the BlurAutoClicker website link" /></a>
+  <a href="https://github.com/organicmaps/organicmaps/pull/14237"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: organicmaps/organicmaps #14237 — [editor] Name crosses in changeset comments" /></a>
+  <a href="https://github.com/lay295/TwitchDownloader/pull/1686"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: lay295/TwitchDownloader #1686 — Preserve the configured font for supported usernames" /></a>
+  <a href="https://github.com/Genymobile/scrcpy/pull/7196"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: Genymobile/scrcpy #7196 — Explain the server upload summary in the FAQ" /></a>
   <a href="https://github.com/tobi/qmd/pull/1143"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: tobi/qmd #1143 — fix(mcp): reject unknown collection filters" /></a>
 </p>
 
