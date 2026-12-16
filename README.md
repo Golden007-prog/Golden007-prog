@@ -54,7 +54,7 @@ A selection of my independent projects, capstone work and team hackathon builds.
 
 Public pull requests in other people’s repositories. Merged cards show contributions merged by someone other than me; open cards show upcoming work awaiting a decision.
 
-<img src="./assets/contributions/overview.svg" width="100%" alt="248 merged contributions, 117 open pull requests, across 327 external projects" />
+<img src="./assets/contributions/overview.svg" width="100%" alt="249 merged contributions, 117 open pull requests, across 328 external projects" />
 
 #### Merged contributions
 
