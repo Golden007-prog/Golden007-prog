@@ -69,9 +69,9 @@ Public pull requests in other people’s repositories. Merged cards show contrib
 
 <p align="left">
   <a href="https://github.com/karthink/gptel/pull/1607"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: karthink/gptel #1607 — README: replace screenshots with keyboard instructions" /></a>
-  <a href="https://github.com/Mic92/sops-nix/pull/1015"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: Mic92/sops-nix #1015 — README: clarify string values for selected secret keys" /></a>
-  <a href="https://github.com/organicmaps/organicmaps/pull/14237"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: organicmaps/organicmaps #14237 — [editor] Name crosses in changeset comments" /></a>
-  <a href="https://github.com/lay295/TwitchDownloader/pull/1686"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: lay295/TwitchDownloader #1686 — Preserve the configured font for supported usernames" /></a>
+  <a href="https://github.com/koalaman/shellcheck/pull/3640"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: koalaman/shellcheck #3640 — Report constant test results for nonempty parameter defaults" /></a>
+  <a href="https://github.com/Mic92/sops-nix/pull/1015"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: Mic92/sops-nix #1015 — README: clarify string values for selected secret keys" /></a>
+  <a href="https://github.com/organicmaps/organicmaps/pull/14237"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: organicmaps/organicmaps #14237 — [editor] Name crosses in changeset comments" /></a>
 </p>
 
 [Explore all my public contributions](https://github.com/pulls?q=is%3Apr%20is%3Apublic%20author%3AGolden007-prog%20-user%3AGolden007-prog) · Cards refresh automatically every 6 hours.
