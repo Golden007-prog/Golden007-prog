@@ -54,15 +54,15 @@ A selection of my independent projects, capstone work and team hackathon builds.
 
 Public pull requests in other people’s repositories. Merged cards show contributions merged by someone other than me; open cards show upcoming work awaiting a decision.
 
-<img src="./assets/contributions/overview.svg" width="100%" alt="249 merged contributions, 117 open pull requests, across 328 external projects" />
+<img src="./assets/contributions/overview.svg" width="100%" alt="251 merged contributions, 115 open pull requests, across 328 external projects" />
 
 #### Merged contributions
 
 <p align="left">
-  <a href="https://github.com/mdn/content/pull/46694"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: mdn/content #46694 — Clarify the response format for HTTP 423 Locked" /></a>
-  <a href="https://github.com/vim-test/vim-test/pull/954"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: vim-test/vim-test #954 — feat: Support named Testify subtests in Delve TestNearest" /></a>
-  <a href="https://github.com/obsidianmd/obsidian-skills/pull/170"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: obsidianmd/obsidian-skills #170 — docs(bases): show how a view uses a custom summary" /></a>
-  <a href="https://github.com/ChrisTitusTech/winutil/pull/5305"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: ChrisTitusTech/winutil #5305 — fix(install): update the BlurAutoClicker website link" /></a>
+  <a href="https://github.com/sveltejs/svelte/pull/19424"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: sveltejs/svelte #19424 — docs: type dynamic component bindings in Svelte 5" /></a>
+  <a href="https://github.com/affaan-m/ECC/pull/4208"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: affaan-m/ECC #4208 — docs: clarify HTTPX retries in search-first" /></a>
+  <a href="https://github.com/mdn/content/pull/46694"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: mdn/content #46694 — Clarify the response format for HTTP 423 Locked" /></a>
+  <a href="https://github.com/vim-test/vim-test/pull/954"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: vim-test/vim-test #954 — feat: Support named Testify subtests in Delve TestNearest" /></a>
 </p>
 
 #### Upcoming · open pull requests
