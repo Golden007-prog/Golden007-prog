@@ -54,24 +54,24 @@ A selection of my independent projects, capstone work and team hackathon builds.
 
 Public pull requests in other people’s repositories. Merged cards show contributions merged by someone other than me; open cards show upcoming work awaiting a decision.
 
-<img src="./assets/contributions/overview.svg" width="100%" alt="251 merged contributions, 115 open pull requests, across 328 external projects" />
+<img src="./assets/contributions/overview.svg" width="100%" alt="252 merged contributions, 114 open pull requests, across 328 external projects" />
 
 #### Merged contributions
 
 <p align="left">
-  <a href="https://github.com/sveltejs/svelte/pull/19424"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: sveltejs/svelte #19424 — docs: type dynamic component bindings in Svelte 5" /></a>
-  <a href="https://github.com/affaan-m/ECC/pull/4208"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: affaan-m/ECC #4208 — docs: clarify HTTPX retries in search-first" /></a>
-  <a href="https://github.com/mdn/content/pull/46694"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: mdn/content #46694 — Clarify the response format for HTTP 423 Locked" /></a>
-  <a href="https://github.com/vim-test/vim-test/pull/954"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: vim-test/vim-test #954 — feat: Support named Testify subtests in Delve TestNearest" /></a>
+  <a href="https://github.com/AlDanial/cloc/pull/1006"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: AlDanial/cloc #1006 — Fix Git diffs with BSD tar when files span archive batches" /></a>
+  <a href="https://github.com/sveltejs/svelte/pull/19424"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: sveltejs/svelte #19424 — docs: type dynamic component bindings in Svelte 5" /></a>
+  <a href="https://github.com/affaan-m/ECC/pull/4208"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: affaan-m/ECC #4208 — docs: clarify HTTPX retries in search-first" /></a>
+  <a href="https://github.com/mdn/content/pull/46694"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: mdn/content #46694 — Clarify the response format for HTTP 423 Locked" /></a>
 </p>
 
 #### Upcoming · open pull requests
 
 <p align="left">
-  <a href="https://github.com/karthink/gptel/pull/1607"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: karthink/gptel #1607 — README: replace screenshots with keyboard instructions" /></a>
-  <a href="https://github.com/koalaman/shellcheck/pull/3640"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: koalaman/shellcheck #3640 — Report constant test results for nonempty parameter defaults" /></a>
-  <a href="https://github.com/Mic92/sops-nix/pull/1015"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: Mic92/sops-nix #1015 — README: clarify string values for selected secret keys" /></a>
-  <a href="https://github.com/organicmaps/organicmaps/pull/14237"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: organicmaps/organicmaps #14237 — [editor] Name crosses in changeset comments" /></a>
+  <a href="https://github.com/wallabag/wallabag/pull/9263"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: wallabag/wallabag #9263 — Use protected POST forms for browser logout" /></a>
+  <a href="https://github.com/karthink/gptel/pull/1607"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: karthink/gptel #1607 — README: replace screenshots with keyboard instructions" /></a>
+  <a href="https://github.com/koalaman/shellcheck/pull/3640"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: koalaman/shellcheck #3640 — Report constant test results for nonempty parameter defaults" /></a>
+  <a href="https://github.com/Mic92/sops-nix/pull/1015"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: Mic92/sops-nix #1015 — README: clarify string values for selected secret keys" /></a>
 </p>
 
 [Explore all my public contributions](https://github.com/pulls?q=is%3Apr%20is%3Apublic%20author%3AGolden007-prog%20-user%3AGolden007-prog) · Cards refresh automatically every 6 hours.
