@@ -54,15 +54,15 @@ A selection of my independent projects, capstone work and team hackathon builds.
 
 Public pull requests in other people’s repositories. Merged cards show contributions merged by someone other than me; open cards show upcoming work awaiting a decision.
 
-<img src="./assets/contributions/overview.svg" width="100%" alt="252 merged contributions, 113 open pull requests, across 327 external projects" />
+<img src="./assets/contributions/overview.svg" width="100%" alt="253 merged contributions, 112 open pull requests, across 327 external projects" />
 
 #### Merged contributions
 
 <p align="left">
-  <a href="https://github.com/AlDanial/cloc/pull/1006"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: AlDanial/cloc #1006 — Fix Git diffs with BSD tar when files span archive batches" /></a>
-  <a href="https://github.com/sveltejs/svelte/pull/19424"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: sveltejs/svelte #19424 — docs: type dynamic component bindings in Svelte 5" /></a>
-  <a href="https://github.com/affaan-m/ECC/pull/4208"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: affaan-m/ECC #4208 — docs: clarify HTTPX retries in search-first" /></a>
-  <a href="https://github.com/mdn/content/pull/46694"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: mdn/content #46694 — Clarify the response format for HTTP 423 Locked" /></a>
+  <a href="https://github.com/dense-analysis/ale/pull/5184"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: dense-analysis/ale #5184 — Separate C++ Flawfinder command options" /></a>
+  <a href="https://github.com/AlDanial/cloc/pull/1006"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: AlDanial/cloc #1006 — Fix Git diffs with BSD tar when files span archive batches" /></a>
+  <a href="https://github.com/sveltejs/svelte/pull/19424"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: sveltejs/svelte #19424 — docs: type dynamic component bindings in Svelte 5" /></a>
+  <a href="https://github.com/affaan-m/ECC/pull/4208"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: affaan-m/ECC #4208 — docs: clarify HTTPX retries in search-first" /></a>
 </p>
 
 #### Upcoming · open pull requests
