@@ -54,7 +54,7 @@ A selection of my independent projects, capstone work and team hackathon builds.
 
 Public pull requests in other people’s repositories. Merged cards show contributions merged by someone other than me; open cards show upcoming work awaiting a decision.
 
-<img src="./assets/contributions/overview.svg" width="100%" alt="253 merged contributions, 112 open pull requests, across 327 external projects" />
+<img src="./assets/contributions/overview.svg" width="100%" alt="253 merged contributions, 111 open pull requests, across 326 external projects" />
 
 #### Merged contributions
 
@@ -68,10 +68,10 @@ Public pull requests in other people’s repositories. Merged cards show contrib
 #### Upcoming · open pull requests
 
 <p align="left">
-  <a href="https://github.com/jzheaux/reader/pull/312"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: jzheaux/reader #312 — Give list choice radios a 24-pixel target" /></a>
-  <a href="https://github.com/wallabag/wallabag/pull/9263"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: wallabag/wallabag #9263 — Use protected POST forms for browser logout" /></a>
-  <a href="https://github.com/karthink/gptel/pull/1607"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: karthink/gptel #1607 — README: replace screenshots with keyboard instructions" /></a>
-  <a href="https://github.com/koalaman/shellcheck/pull/3640"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: koalaman/shellcheck #3640 — Report constant test results for nonempty parameter defaults" /></a>
+  <a href="https://github.com/Mic92/sops-nix/pull/1015"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: Mic92/sops-nix #1015 — README: clarify string values for selected secret keys" /></a>
+  <a href="https://github.com/jzheaux/reader/pull/312"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: jzheaux/reader #312 — Give list choice radios a 24-pixel target" /></a>
+  <a href="https://github.com/wallabag/wallabag/pull/9263"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: wallabag/wallabag #9263 — Use protected POST forms for browser logout" /></a>
+  <a href="https://github.com/karthink/gptel/pull/1607"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: karthink/gptel #1607 — README: replace screenshots with keyboard instructions" /></a>
 </p>
 
 [Explore all my public contributions](https://github.com/pulls?q=is%3Apr%20is%3Apublic%20author%3AGolden007-prog%20-user%3AGolden007-prog) · Cards refresh automatically every 6 hours.
