@@ -54,24 +54,24 @@ A selection of my independent projects, capstone work and team hackathon builds.
 
 Public pull requests in other people’s repositories. Merged cards show contributions merged by someone other than me; open cards show upcoming work awaiting a decision.
 
-<img src="./assets/contributions/overview.svg" width="100%" alt="254 merged contributions, 109 open pull requests, across 325 external projects" />
+<img src="./assets/contributions/overview.svg" width="100%" alt="255 merged contributions, 108 open pull requests, across 325 external projects" />
 
 #### Merged contributions
 
 <p align="left">
-  <a href="https://github.com/Smaug6739/Alexandrie/pull/834"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: Smaug6739/Alexandrie #834 — fix: sidebar New Doc workspace selection" /></a>
-  <a href="https://github.com/dense-analysis/ale/pull/5184"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: dense-analysis/ale #5184 — Separate C++ Flawfinder command options" /></a>
-  <a href="https://github.com/AlDanial/cloc/pull/1006"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: AlDanial/cloc #1006 — Fix Git diffs with BSD tar when files span archive batches" /></a>
-  <a href="https://github.com/sveltejs/svelte/pull/19424"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: sveltejs/svelte #19424 — docs: type dynamic component bindings in Svelte 5" /></a>
+  <a href="https://github.com/gosom/google-maps-scraper/pull/365"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: gosom/google-maps-scraper #365 — Pin a compatible Redoc bundle for the API documentation" /></a>
+  <a href="https://github.com/Smaug6739/Alexandrie/pull/834"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: Smaug6739/Alexandrie #834 — fix: sidebar New Doc workspace selection" /></a>
+  <a href="https://github.com/dense-analysis/ale/pull/5184"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: dense-analysis/ale #5184 — Separate C++ Flawfinder command options" /></a>
+  <a href="https://github.com/AlDanial/cloc/pull/1006"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: AlDanial/cloc #1006 — Fix Git diffs with BSD tar when files span archive batches" /></a>
 </p>
 
 #### Upcoming · open pull requests
 
 <p align="left">
-  <a href="https://github.com/Seafoam-Labs/Shelly-ALPM/pull/2328"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: Seafoam-Labs/Shelly-ALPM #2328 — gtk: show Download and Install steps only for applicable transactions" /></a>
-  <a href="https://github.com/Mic92/sops-nix/pull/1015"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: Mic92/sops-nix #1015 — README: clarify string values for selected secret keys" /></a>
-  <a href="https://github.com/jzheaux/reader/pull/312"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: jzheaux/reader #312 — Give list choice radios a 24-pixel target" /></a>
-  <a href="https://github.com/wallabag/wallabag/pull/9263"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: wallabag/wallabag #9263 — Use protected POST forms for browser logout" /></a>
+  <a href="https://github.com/SWE-agent/mini-swe-agent/pull/1072"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: SWE-agent/mini-swe-agent #1072 — fix(models): enforce global call limits before model queries" /></a>
+  <a href="https://github.com/parvez3019/log4error/pull/32"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: parvez3019/log4error #32 — docs: add Gradle starter setup and compatibility" /></a>
+  <a href="https://github.com/Seafoam-Labs/Shelly-ALPM/pull/2328"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: Seafoam-Labs/Shelly-ALPM #2328 — gtk: show Download and Install steps only for applicable transactions" /></a>
+  <a href="https://github.com/Mic92/sops-nix/pull/1015"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: Mic92/sops-nix #1015 — README: clarify string values for selected secret keys" /></a>
 </p>
 
 [Explore all my public contributions](https://github.com/pulls?q=is%3Apr%20is%3Apublic%20author%3AGolden007-prog%20-user%3AGolden007-prog) · Cards refresh automatically every 6 hours.
