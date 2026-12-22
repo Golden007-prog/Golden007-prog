@@ -54,24 +54,24 @@ A selection of my independent projects, capstone work and team hackathon builds.
 
 Public pull requests in other people’s repositories. Merged cards show contributions merged by someone other than me; open cards show upcoming work awaiting a decision.
 
-<img src="./assets/contributions/overview.svg" width="100%" alt="256 merged contributions, 107 open pull requests, across 325 external projects" />
+<img src="./assets/contributions/overview.svg" width="100%" alt="257 merged contributions, 106 open pull requests, across 325 external projects" />
 
 #### Merged contributions
 
 <p align="left">
-  <a href="https://github.com/neondatabase/website/pull/7218"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: neondatabase/website #7218 — Link Claimable Neon from the serverless driver guide" /></a>
-  <a href="https://github.com/gosom/google-maps-scraper/pull/365"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: gosom/google-maps-scraper #365 — Pin a compatible Redoc bundle for the API documentation" /></a>
-  <a href="https://github.com/Smaug6739/Alexandrie/pull/834"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: Smaug6739/Alexandrie #834 — fix: sidebar New Doc workspace selection" /></a>
-  <a href="https://github.com/dense-analysis/ale/pull/5184"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: dense-analysis/ale #5184 — Separate C++ Flawfinder command options" /></a>
+  <a href="https://github.com/roundcube/roundcubemail/pull/10467"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: roundcube/roundcubemail #10467 — Keep the Elastic recipient dialog visible at fractional zoom" /></a>
+  <a href="https://github.com/neondatabase/website/pull/7218"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: neondatabase/website #7218 — Link Claimable Neon from the serverless driver guide" /></a>
+  <a href="https://github.com/gosom/google-maps-scraper/pull/365"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: gosom/google-maps-scraper #365 — Pin a compatible Redoc bundle for the API documentation" /></a>
+  <a href="https://github.com/Smaug6739/Alexandrie/pull/834"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: Smaug6739/Alexandrie #834 — fix: sidebar New Doc workspace selection" /></a>
 </p>
 
 #### Upcoming · open pull requests
 
 <p align="left">
-  <a href="https://github.com/pyenv/pyenv/pull/3671"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: pyenv/pyenv #3671 — pypy2.7-8.0.1: use pypy_binary_unavailable()" /></a>
-  <a href="https://github.com/roundcube/roundcubemail/pull/10467"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: roundcube/roundcubemail #10467 — Keep the Elastic recipient dialog visible at fractional zoom" /></a>
-  <a href="https://github.com/jzheaux/reader/pull/312"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: jzheaux/reader #312 — Give list choice radios a 24-pixel target" /></a>
-  <a href="https://github.com/SWE-agent/mini-swe-agent/pull/1072"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: SWE-agent/mini-swe-agent #1072 — fix(models): enforce global call limits before model queries" /></a>
+  <a href="https://github.com/HeshamFS/materials-simulation-skills/pull/15"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: HeshamFS/materials-simulation-skills #15 — Add deterministic PBS job headers" /></a>
+  <a href="https://github.com/SWE-agent/mini-swe-agent/pull/1072"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: SWE-agent/mini-swe-agent #1072 — fix(models): enforce global call limits before model queries" /></a>
+  <a href="https://github.com/tobi/qmd/pull/1143"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: tobi/qmd #1143 — fix(mcp): reject unknown collection filters" /></a>
+  <a href="https://github.com/vaibhav-kakde-in/mdhero/pull/232"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: vaibhav-kakde-in/mdhero #232 — Release the Windows launch directory when opening Markdown files" /></a>
 </p>
 
 [Explore all my public contributions](https://github.com/pulls?q=is%3Apr%20is%3Apublic%20author%3AGolden007-prog%20-user%3AGolden007-prog) · Cards refresh automatically every 6 hours.
