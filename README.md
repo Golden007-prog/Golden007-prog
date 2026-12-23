@@ -54,7 +54,7 @@ A selection of my independent projects, capstone work and team hackathon builds.
 
 Public pull requests in other people’s repositories. Merged cards show contributions merged by someone other than me; open cards show upcoming work awaiting a decision.
 
-<img src="./assets/contributions/overview.svg" width="100%" alt="259 merged contributions, 104 open pull requests, across 325 external projects" />
+<img src="./assets/contributions/overview.svg" width="100%" alt="259 merged contributions, 105 open pull requests, across 326 external projects" />
 
 #### Merged contributions
 
@@ -69,9 +69,9 @@ Public pull requests in other people’s repositories. Merged cards show contrib
 
 <p align="left">
   <a href="https://github.com/HeshamFS/materials-simulation-skills/pull/15"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: HeshamFS/materials-simulation-skills #15 — Add deterministic PBS job headers" /></a>
-  <a href="https://github.com/SWE-agent/mini-swe-agent/pull/1072"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: SWE-agent/mini-swe-agent #1072 — fix(models): enforce global call limits before model queries" /></a>
-  <a href="https://github.com/tobi/qmd/pull/1143"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: tobi/qmd #1143 — fix(mcp): reject unknown collection filters" /></a>
-  <a href="https://github.com/vaibhav-kakde-in/mdhero/pull/232"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: vaibhav-kakde-in/mdhero #232 — Release the Windows launch directory when opening Markdown files" /></a>
+  <a href="https://github.com/galfrevn/apollo/pull/98"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: galfrevn/apollo #98 — test(console): cover docs route navigation" /></a>
+  <a href="https://github.com/Viren070/AIOStreams/pull/2027"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: Viren070/AIOStreams #2027 — fix(core): refresh the catalog shuffle when persistence changes" /></a>
+  <a href="https://github.com/Viren070/AIOStreams/pull/1968"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: Viren070/AIOStreams #1968 — Keep stream progress on the newest active read" /></a>
 </p>
 
 [Explore all my public contributions](https://github.com/pulls?q=is%3Apr%20is%3Apublic%20author%3AGolden007-prog%20-user%3AGolden007-prog) · Cards refresh automatically every 6 hours.
