@@ -54,15 +54,15 @@ A selection of my independent projects, capstone work and team hackathon builds.
 
 Public pull requests in other people’s repositories. Merged cards show contributions merged by someone other than me; open cards show upcoming work awaiting a decision.
 
-<img src="./assets/contributions/overview.svg" width="100%" alt="257 merged contributions, 106 open pull requests, across 325 external projects" />
+<img src="./assets/contributions/overview.svg" width="100%" alt="258 merged contributions, 105 open pull requests, across 325 external projects" />
 
 #### Merged contributions
 
 <p align="left">
-  <a href="https://github.com/roundcube/roundcubemail/pull/10467"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: roundcube/roundcubemail #10467 — Keep the Elastic recipient dialog visible at fractional zoom" /></a>
-  <a href="https://github.com/neondatabase/website/pull/7218"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: neondatabase/website #7218 — Link Claimable Neon from the serverless driver guide" /></a>
-  <a href="https://github.com/gosom/google-maps-scraper/pull/365"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: gosom/google-maps-scraper #365 — Pin a compatible Redoc bundle for the API documentation" /></a>
-  <a href="https://github.com/Smaug6739/Alexandrie/pull/834"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: Smaug6739/Alexandrie #834 — fix: sidebar New Doc workspace selection" /></a>
+  <a href="https://github.com/lay295/TwitchDownloader/pull/1686"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: lay295/TwitchDownloader #1686 — Preserve the configured font for supported usernames" /></a>
+  <a href="https://github.com/roundcube/roundcubemail/pull/10467"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: roundcube/roundcubemail #10467 — Keep the Elastic recipient dialog visible at fractional zoom" /></a>
+  <a href="https://github.com/neondatabase/website/pull/7218"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: neondatabase/website #7218 — Link Claimable Neon from the serverless driver guide" /></a>
+  <a href="https://github.com/gosom/google-maps-scraper/pull/365"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: gosom/google-maps-scraper #365 — Pin a compatible Redoc bundle for the API documentation" /></a>
 </p>
 
 #### Upcoming · open pull requests
