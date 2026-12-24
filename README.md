@@ -68,10 +68,10 @@ Public pull requests in other people’s repositories. Merged cards show contrib
 #### Upcoming · open pull requests
 
 <p align="left">
-  <a href="https://github.com/HeshamFS/materials-simulation-skills/pull/15"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: HeshamFS/materials-simulation-skills #15 — Add deterministic PBS job headers" /></a>
-  <a href="https://github.com/galfrevn/apollo/pull/98"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: galfrevn/apollo #98 — test(console): cover docs route navigation" /></a>
-  <a href="https://github.com/Viren070/AIOStreams/pull/2027"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: Viren070/AIOStreams #2027 — fix(core): refresh the catalog shuffle when persistence changes" /></a>
-  <a href="https://github.com/Viren070/AIOStreams/pull/1968"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: Viren070/AIOStreams #1968 — Keep stream progress on the newest active read" /></a>
+  <a href="https://github.com/we-promise/sure/pull/5774"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: we-promise/sure #5774 — Skip existing transfers when applying transaction rules" /></a>
+  <a href="https://github.com/HeshamFS/materials-simulation-skills/pull/15"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: HeshamFS/materials-simulation-skills #15 — Add deterministic PBS job headers" /></a>
+  <a href="https://github.com/galfrevn/apollo/pull/98"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: galfrevn/apollo #98 — test(console): cover docs route navigation" /></a>
+  <a href="https://github.com/Viren070/AIOStreams/pull/2027"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: Viren070/AIOStreams #2027 — fix(core): refresh the catalog shuffle when persistence changes" /></a>
 </p>
 
 [Explore all my public contributions](https://github.com/pulls?q=is%3Apr%20is%3Apublic%20author%3AGolden007-prog%20-user%3AGolden007-prog) · Cards refresh automatically every 6 hours.
