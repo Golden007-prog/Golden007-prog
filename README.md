@@ -54,7 +54,7 @@ A selection of my independent projects, capstone work and team hackathon builds.
 
 Public pull requests in other people’s repositories. Merged cards show contributions merged by someone other than me; open cards show upcoming work awaiting a decision.
 
-<img src="./assets/contributions/overview.svg" width="100%" alt="262 merged contributions, 104 open pull requests, across 328 external projects" />
+<img src="./assets/contributions/overview.svg" width="100%" alt="262 merged contributions, 104 open pull requests, across 327 external projects" />
 
 #### Merged contributions
 
@@ -68,10 +68,10 @@ Public pull requests in other people’s repositories. Merged cards show contrib
 #### Upcoming · open pull requests
 
 <p align="left">
-  <a href="https://github.com/zarr-developers/numcodecs/pull/886"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: zarr-developers/numcodecs #886 — Fix LZMA container decoding with custom filters" /></a>
-  <a href="https://github.com/jbranchaud/til/pull/79"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: jbranchaud/til #79 — Group the ten Bash scripting TILs under Bash" /></a>
-  <a href="https://github.com/elementary/website/pull/4249"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: elementary/website #4249 — Improve navigation on the documentation index" /></a>
-  <a href="https://github.com/0niel/university-app/pull/655"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: 0niel/university-app #655 — fix(schedule): edit and delete a personal lesson from its details" /></a>
+  <a href="https://github.com/wallabag/wallabag/pull/9263"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: wallabag/wallabag #9263 — Use protected POST forms for browser logout" /></a>
+  <a href="https://github.com/elementary/website/pull/4250"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: elementary/website #4250 — Set the document direction for right-to-left locales" /></a>
+  <a href="https://github.com/koalaman/shellcheck/pull/3640"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: koalaman/shellcheck #3640 — Report constant test results for nonempty parameter defaults" /></a>
+  <a href="https://github.com/zarr-developers/numcodecs/pull/886"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: zarr-developers/numcodecs #886 — Fix LZMA container decoding with custom filters" /></a>
 </p>
 
 [Explore all my public contributions](https://github.com/pulls?q=is%3Apr%20is%3Apublic%20author%3AGolden007-prog%20-user%3AGolden007-prog) · Cards refresh automatically every 6 hours.
