@@ -54,24 +54,24 @@ A selection of my independent projects, capstone work and team hackathon builds.
 
 Public pull requests in other people’s repositories. Merged cards show contributions merged by someone other than me; open cards show upcoming work awaiting a decision.
 
-<img src="./assets/contributions/overview.svg" width="100%" alt="265 merged contributions, 135 open pull requests, across 360 external projects" />
+<img src="./assets/contributions/overview.svg" width="100%" alt="267 merged contributions, 132 open pull requests, across 359 external projects" />
 
 #### Merged contributions
 
 <p align="left">
-  <a href="https://github.com/blackjax-devs/blackjax/pull/1143"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: blackjax-devs/blackjax #1143 — Preserve differences between chain means under large common offsets" /></a>
-  <a href="https://github.com/HeshamFS/materials-simulation-skills/pull/15"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: HeshamFS/materials-simulation-skills #15 — Add deterministic PBS job headers" /></a>
-  <a href="https://github.com/phoenixframework/phoenix_live_view/pull/4524"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: phoenixframework/phoenix_live_view #4524 — Ignore unrendered viewport children when scrolling" /></a>
-  <a href="https://github.com/huginn/huginn/pull/3868"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: huginn/huginn #3868 — Add a web health check to the default Docker image" /></a>
+  <a href="https://github.com/blixtrade/solana-tx-parse/pull/22"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: blixtrade/solana-tx-parse #22 — Validate explicit RPC URLs in the CLI" /></a>
+  <a href="https://github.com/OpenComDev/zcan/pull/15"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: OpenComDev/zcan #15 — fix: preserve PNG and WebP when cleaning photos" /></a>
+  <a href="https://github.com/blackjax-devs/blackjax/pull/1143"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: blackjax-devs/blackjax #1143 — Preserve differences between chain means under large common offsets" /></a>
+  <a href="https://github.com/HeshamFS/materials-simulation-skills/pull/15"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: HeshamFS/materials-simulation-skills #15 — Add deterministic PBS job headers" /></a>
 </p>
 
 #### Upcoming · open pull requests
 
 <p align="left">
-  <a href="https://github.com/pipecat-ai/pipecat/pull/7806"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: pipecat-ai/pipecat #7806 — fix(openai): keep assistant text before tool calls in Responses history" /></a>
-  <a href="https://github.com/cornellius-gp/linear_operator/pull/198"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: cornellius-gp/linear_operator #198 — Keep the final Lanczos step when CG converges at the iteration limit" /></a>
-  <a href="https://github.com/anthropics/anthropic-sdk-csharp/pull/343"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: anthropics/anthropic-sdk-csharp #343 — perf(helpers): skip rebuilding finalized managed agent history" /></a>
-  <a href="https://github.com/RobertTLange/evosax/pull/124"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: RobertTLange/evosax #124 — Preserve fitness standardization when scores share a large offset" /></a>
+  <a href="https://github.com/Genymobile/scrcpy/pull/7196"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: Genymobile/scrcpy #7196 — Explain the server upload summary in the FAQ" /></a>
+  <a href="https://github.com/we-promise/sure/pull/5774"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: we-promise/sure #5774 — Skip existing transfers when applying transaction rules" /></a>
+  <a href="https://github.com/pipecat-ai/pipecat/pull/7806"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: pipecat-ai/pipecat #7806 — fix(openai): keep assistant text before tool calls in Responses history" /></a>
+  <a href="https://github.com/cornellius-gp/linear_operator/pull/198"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: cornellius-gp/linear_operator #198 — Keep the final Lanczos step when CG converges at the iteration limit" /></a>
 </p>
 
 [Explore all my public contributions](https://github.com/pulls?q=is%3Apr%20is%3Apublic%20author%3AGolden007-prog%20-user%3AGolden007-prog) · Cards refresh automatically every 6 hours.
