@@ -68,10 +68,10 @@ Public pull requests in other people’s repositories. Merged cards show contrib
 #### Upcoming · open pull requests
 
 <p align="left">
-  <a href="https://github.com/tslearn-team/tslearn/pull/942"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: tslearn-team/tslearn #942 — [MRG] Support multivariate matrix profiles with NumPy and STUMPY" /></a>
-  <a href="https://github.com/lmcinnes/pynndescent/pull/349"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: lmcinnes/pynndescent #349 — Stream the default dense 1D Wasserstein distance without temporary arrays" /></a>
-  <a href="https://github.com/probabilists/zuko/pull/87"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: probabilists/zuko #87 — Keep Truncated samples and log probabilities consistent at narrow bounds" /></a>
-  <a href="https://github.com/CMA-ES/pycma/pull/417"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: CMA-ES/pycma #417 — Keep subspace_sphere coordinates fixed for the requested evaluations" /></a>
+  <a href="https://github.com/promptfoo/promptfoo/pull/13701"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: promptfoo/promptfoo #13701 — fix(assertions): preserve equal max-score grades" /></a>
+  <a href="https://github.com/TransformerLensOrg/TransformerLens/pull/2218"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: TransformerLensOrg/TransformerLens #2218 — Keep masked language model loss vectorizable over attention masks" /></a>
+  <a href="https://github.com/pipecat-ai/pipecat/pull/7806"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: pipecat-ai/pipecat #7806 — fix(openai): keep assistant text before tool calls in Responses history" /></a>
+  <a href="https://github.com/lucidrains/x-transformers/pull/475"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: lucidrains/x-transformers #475 — Prevent FP16 overflow in low-temperature multinomial generation" /></a>
 </p>
 
 [Explore all my public contributions](https://github.com/pulls?q=is%3Apr%20is%3Apublic%20author%3AGolden007-prog%20-user%3AGolden007-prog) · Cards refresh automatically every 6 hours.
