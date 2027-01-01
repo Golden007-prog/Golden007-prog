@@ -54,7 +54,7 @@ A selection of my independent projects, capstone work and team hackathon builds.
 
 Public pull requests in other people’s repositories. Merged cards show contributions merged by someone other than me; open cards show upcoming work awaiting a decision.
 
-<img src="./assets/contributions/overview.svg" width="100%" alt="267 merged contributions, 132 open pull requests, across 359 external projects" />
+<img src="./assets/contributions/overview.svg" width="100%" alt="267 merged contributions, 144 open pull requests, across 371 external projects" />
 
 #### Merged contributions
 
@@ -68,10 +68,10 @@ Public pull requests in other people’s repositories. Merged cards show contrib
 #### Upcoming · open pull requests
 
 <p align="left">
-  <a href="https://github.com/Genymobile/scrcpy/pull/7196"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: Genymobile/scrcpy #7196 — Explain the server upload summary in the FAQ" /></a>
-  <a href="https://github.com/we-promise/sure/pull/5774"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: we-promise/sure #5774 — Skip existing transfers when applying transaction rules" /></a>
-  <a href="https://github.com/pipecat-ai/pipecat/pull/7806"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: pipecat-ai/pipecat #7806 — fix(openai): keep assistant text before tool calls in Responses history" /></a>
-  <a href="https://github.com/cornellius-gp/linear_operator/pull/198"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: cornellius-gp/linear_operator #198 — Keep the final Lanczos step when CG converges at the iteration limit" /></a>
+  <a href="https://github.com/tslearn-team/tslearn/pull/942"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: tslearn-team/tslearn #942 — [MRG] Support multivariate matrix profiles with NumPy and STUMPY" /></a>
+  <a href="https://github.com/lmcinnes/pynndescent/pull/349"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: lmcinnes/pynndescent #349 — Stream the default dense 1D Wasserstein distance without temporary arrays" /></a>
+  <a href="https://github.com/probabilists/zuko/pull/87"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: probabilists/zuko #87 — Keep Truncated samples and log probabilities consistent at narrow bounds" /></a>
+  <a href="https://github.com/CMA-ES/pycma/pull/417"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: CMA-ES/pycma #417 — Keep subspace_sphere coordinates fixed for the requested evaluations" /></a>
 </p>
 
 [Explore all my public contributions](https://github.com/pulls?q=is%3Apr%20is%3Apublic%20author%3AGolden007-prog%20-user%3AGolden007-prog) · Cards refresh automatically every 6 hours.
