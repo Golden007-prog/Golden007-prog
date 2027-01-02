@@ -54,24 +54,24 @@ A selection of my independent projects, capstone work and team hackathon builds.
 
 Public pull requests in other people’s repositories. Merged cards show contributions merged by someone other than me; open cards show upcoming work awaiting a decision.
 
-<img src="./assets/contributions/overview.svg" width="100%" alt="267 merged contributions, 144 open pull requests, across 371 external projects" />
+<img src="./assets/contributions/overview.svg" width="100%" alt="270 merged contributions, 141 open pull requests, across 371 external projects" />
 
 #### Merged contributions
 
 <p align="left">
-  <a href="https://github.com/blixtrade/solana-tx-parse/pull/22"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: blixtrade/solana-tx-parse #22 — Validate explicit RPC URLs in the CLI" /></a>
-  <a href="https://github.com/OpenComDev/zcan/pull/15"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: OpenComDev/zcan #15 — fix: preserve PNG and WebP when cleaning photos" /></a>
-  <a href="https://github.com/blackjax-devs/blackjax/pull/1143"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: blackjax-devs/blackjax #1143 — Preserve differences between chain means under large common offsets" /></a>
-  <a href="https://github.com/HeshamFS/materials-simulation-skills/pull/15"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: HeshamFS/materials-simulation-skills #15 — Add deterministic PBS job headers" /></a>
+  <a href="https://github.com/blixtrade/solana-token-meta/pull/21"><img src="./assets/contributions/merged-1.svg" width="400" alt="Merged: blixtrade/solana-token-meta #21 — Reject unknown CLI flags and invalid RPC URLs" /></a>
+  <a href="https://github.com/blixtrade/pump-curve-rs/pull/22"><img src="./assets/contributions/merged-2.svg" width="400" alt="Merged: blixtrade/pump-curve-rs #22 — Format buy and sell quotes with exact decimal amounts" /></a>
+  <a href="https://github.com/MiXaiLL76/faster_coco_eval/pull/156"><img src="./assets/contributions/merged-3.svg" width="400" alt="Merged: MiXaiLL76/faster_coco_eval #156 — Compute mean PR area at the largest COCO detection limit" /></a>
+  <a href="https://github.com/blixtrade/solana-tx-parse/pull/22"><img src="./assets/contributions/merged-4.svg" width="400" alt="Merged: blixtrade/solana-tx-parse #22 — Validate explicit RPC URLs in the CLI" /></a>
 </p>
 
 #### Upcoming · open pull requests
 
 <p align="left">
-  <a href="https://github.com/promptfoo/promptfoo/pull/13701"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: promptfoo/promptfoo #13701 — fix(assertions): preserve equal max-score grades" /></a>
-  <a href="https://github.com/TransformerLensOrg/TransformerLens/pull/2218"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: TransformerLensOrg/TransformerLens #2218 — Keep masked language model loss vectorizable over attention masks" /></a>
-  <a href="https://github.com/pipecat-ai/pipecat/pull/7806"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: pipecat-ai/pipecat #7806 — fix(openai): keep assistant text before tool calls in Responses history" /></a>
-  <a href="https://github.com/lucidrains/x-transformers/pull/475"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: lucidrains/x-transformers #475 — Prevent FP16 overflow in low-temperature multinomial generation" /></a>
+  <a href="https://github.com/QwenLM/qwen-code/pull/19008"><img src="./assets/contributions/open-1.svg" width="400" alt="Open: QwenLM/qwen-code #19008 — Fix Windows deferred updater process waits" /></a>
+  <a href="https://github.com/promptfoo/promptfoo/pull/13701"><img src="./assets/contributions/open-2.svg" width="400" alt="Open: promptfoo/promptfoo #13701 — fix(assertions): preserve equal max-score grades" /></a>
+  <a href="https://github.com/TransformerLensOrg/TransformerLens/pull/2218"><img src="./assets/contributions/open-3.svg" width="400" alt="Open: TransformerLensOrg/TransformerLens #2218 — Keep masked language model loss vectorizable over attention masks" /></a>
+  <a href="https://github.com/pipecat-ai/pipecat/pull/7806"><img src="./assets/contributions/open-4.svg" width="400" alt="Open: pipecat-ai/pipecat #7806 — fix(openai): keep assistant text before tool calls in Responses history" /></a>
 </p>
 
 [Explore all my public contributions](https://github.com/pulls?q=is%3Apr%20is%3Apublic%20author%3AGolden007-prog%20-user%3AGolden007-prog) · Cards refresh automatically every 6 hours.
